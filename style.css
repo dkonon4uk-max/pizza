@@ -1,0 +1,30 @@
+ body {
+     text-align: center;
+     width: 600px;
+     border: 2px solid;
+     margin-right: auto;
+     margin-left: auto;
+     padding: 24px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+ }
+
+ h1 {
+     text-transform: uppercase;
+     color: rgb(129, 4, 4);
+ }
+
+ img {
+     border-radius: 50%;
+     margin-bottom: 40px;
+     display: block;
+     margin-right: auto;
+     margin-left: auto;
+ }
+
+ ul {
+     text-align: left;
+ }
+
+ p {
+     text-align: justify;
+ }
